@@ -1,0 +1,13 @@
+Game Requirements
+- Player class
+- Board class
+
+Player class Requirements
+- Prompt Column
+- Prompt Row
+
+Board class Requirements
+- Start with 9 empty spaces for the Board
+- Check if desired spot is available
+- Set desired spot to X or 0
+- Check for a win
