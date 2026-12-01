@@ -11,3 +11,4 @@ Board class Requirements
 - Check if desired spot is available
 - Set desired spot to X or 0
 - Check for a win
+- Board resets when player wins <--- **NEW REQUIREMENT**

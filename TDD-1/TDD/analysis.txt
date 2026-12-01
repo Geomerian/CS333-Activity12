@@ -1,0 +1,4 @@
+In comparison to the code I wrote in week 3, the overall implementation of certain features is different.
+With this, the functions and methods used were more result and test-oriented rather that functionality driven.
+This is because we first considered how each function would pass a test instead of how it would contribute to
+establishing a game of tic tac toe.
