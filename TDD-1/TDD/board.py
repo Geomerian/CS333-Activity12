@@ -20,8 +20,9 @@ class Board:
     def is_full(self):
         """Return True if there are no empty spaces."""
         for row in self.grid:
-            if " " in row:
+            if "-" in row:
                 return False
+        return True
 
     def check_winner(self, mark):
         """Return True if mark has three in a row."""
@@ -65,11 +66,15 @@ class Board:
 
     def reset(self):
         """Reset the game to its initial state."""
-        pass
+        self.grid = [["-" for _ in range(3)] for _ in range(3)]
     
     def is_game_over(self):
         """Return True if there is a winner or the board is full."""
-        pass
+        return (
+            self.check_winner('X')
+            or self.check_winner('O')
+            or self.is_full()
+        )
 
     def get_winner(self):
         pass
